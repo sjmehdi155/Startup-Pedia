@@ -1,0 +1,271 @@
+[
+    {
+        "id": "course-1",
+        "title": "Mastering Digital Marketing: From Zero to Hero",
+        "category": "Marketing",
+        "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop",
+        "rating": 4.8,
+        "reviews": 1250,
+        "author": "Anjali Gupta",
+        "date": "Jan 15, 2024",
+        "enrollmentCount": 5400,
+        "description": "Learn the core concepts of digital marketing, SEO, SEM, and social media strategy. This course is designed for beginners and intermediate marketers who want to scale their brand presence.",
+        "objectives": [
+            "Understand the digital marketing landscape",
+            "Master SEO techniques for better ranking",
+            "Create high-converting social media campaigns",
+            "Analyze data to optimize marketing ROI",
+            "Build a personal brand from scratch"
+        ],
+        "requirements": [
+            "Basic understanding of social media",
+            "A computer with internet access",
+            "Willingness to learn and experiment"
+        ],
+        "modules": [
+            {
+                "title": "Introduction to Digital Marketing",
+                "lessons": [
+                    "What is Digital Marketing?",
+                    "The Customer Journey",
+                    "Setting Your Goals"
+                ]
+            },
+            {
+                "title": "Search Engine Optimization (SEO)",
+                "lessons": [
+                    "On-Page SEO Basics",
+                    "Keyword Research",
+                    "Off-Page SEO & Backlinks"
+                ]
+            },
+            {
+                "title": "Social Media Marketing",
+                "lessons": [
+                    "Facebook & Instagram Ads",
+                    "LinkedIn for B2B",
+                    "Content Strategy"
+                ]
+            }
+        ],
+        "instructor": {
+            "name": "Anjali Gupta",
+            "title": "Senior Marketing Strategist",
+            "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop",
+            "bio": "Anjali is a marketing expert with over 10 years of experience helping startups grow from zero to million-dollar valuations.",
+            "expertIn": [
+                "SEO",
+                "Growth Hacking",
+                "Brand Strategy"
+            ],
+            "fluentIn": [
+                "English",
+                "Hindi"
+            ],
+            "education": [
+                "MBA in Marketing - IIM Bangalore"
+            ],
+            "experience": [
+                "Ex-Head of Growth at TechSark",
+                "Consultant for 50+ Startups"
+            ]
+        }
+    },
+    {
+        "id": "course-2",
+        "title": "Product Management for Startups",
+        "category": "Product Management",
+        "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop",
+        "rating": 4.9,
+        "reviews": 850,
+        "author": "Rohan Verma",
+        "date": "Feb 02, 2024",
+        "enrollmentCount": 3200,
+        "description": "A comprehensive guide to managing products in a fast-paced startup environment. Learn how to prioritize features, build roadmaps, and work with engineering teams.",
+        "objectives": [
+            "Define a clear product vision",
+            "Prioritize features using data-driven frameworks",
+            "Build and communicate product roadmaps",
+            "Master the art of stakeholder management",
+            "Lauch products that users love"
+        ],
+        "requirements": [
+            "Basic understanding of software development lifecycle",
+            "Analytical mindset",
+            "Strong communication skills"
+        ],
+        "modules": [
+            {
+                "title": "The Role of a PM in a Startup",
+                "lessons": [
+                    "PM vs Project Manager",
+                    "The Startup Lifecycle",
+                    "Finding Market Fit"
+                ]
+            },
+            {
+                "title": "Product Strategy & Roadmap",
+                "lessons": [
+                    "Setting Objectives & KR",
+                    "Prioritization Frameworks",
+                    "Agile Methodology"
+                ]
+            }
+        ],
+        "instructor": {
+            "name": "Rohan Verma",
+            "title": "Lead Product Manager",
+            "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop",
+            "bio": "Rohan has built and launched over 15 successful products in the fintech and edtech space.",
+            "expertIn": [
+                "Product Strategy",
+                "User Research",
+                "Agile"
+            ],
+            "fluentIn": [
+                "English",
+                "Marathi"
+            ],
+            "education": [
+                "B.Tech - IIT Bombay",
+                "MS in Comp Sci - Stanford"
+            ],
+            "experience": [
+                "Product Lead at Fintechly",
+                "Co-founder of Edify"
+            ]
+        }
+    },
+    {
+        "id": "course-3",
+        "title": "Business Development & Sales Mastery",
+        "category": "Business Development",
+        "thumbnail": "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1974&auto=format&fit=crop",
+        "rating": 4.7,
+        "reviews": 600,
+        "author": "Amit Sharma",
+        "date": "Dec 10, 2023",
+        "enrollmentCount": 2100,
+        "description": "Transform your sales process and drive business growth with proven strategies. Learn cold emailing, negotiation, and relationship building.",
+        "objectives": [
+            "Master cold outreach techniques",
+            "Build a high-performance sales funnel",
+            "Negotiate deals with confidence",
+            "Nurture long-term business relationships",
+            "Close deals faster and more effectively"
+        ],
+        "requirements": [
+            "A passion for sales and people",
+            "Basic communication skills",
+            "Willingness to face rejection"
+        ],
+        "modules": [
+            {
+                "title": "The Sales Mindset",
+                "lessons": [
+                    "Dealing with Rejection",
+                    "The Psychology of Selling",
+                    "Goal Setting"
+                ]
+            },
+            {
+                "title": "Lead Generation",
+                "lessons": [
+                    "LinkedIn Prospecting",
+                    "Cold Emailing Strategies",
+                    "Networking Basics"
+                ]
+            }
+        ],
+        "instructor": {
+            "name": "Amit Sharma",
+            "title": "Growth Specialist",
+            "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop",
+            "bio": "Amit has helped over 100 SMBs double their revenue through strategic sales interventions.",
+            "expertIn": [
+                "Sales Funnels",
+                "Negotiation",
+                "B2B Sales"
+            ],
+            "fluentIn": [
+                "English",
+                "Hindi",
+                "Punjabi"
+            ],
+            "education": [
+                "BBA - Amity University",
+                "Executive Program - Harvard"
+            ],
+            "experience": [
+                "VP Sales at GlobalConnect",
+                "Founder of SalesBloom"
+            ]
+        }
+    },
+    {
+        "id": "course-4",
+        "title": "Financial Management for Entrepreneurs",
+        "category": "Financial Management",
+        "thumbnail": "https://images.unsplash.com/photo-1554224155-16974a4ea2c5?q=80&w=2070&auto=format&fit=crop",
+        "rating": 4.8,
+        "reviews": 450,
+        "author": "Sarah Kidwai",
+        "date": "Feb 20, 2024",
+        "enrollmentCount": 1800,
+        "description": "Understand the numbers behind your business. Learn about cash flow, budgeting, taxation, and financial planning for startups.",
+        "objectives": [
+            "Interpret financial statements",
+            "Manage cash flow effectively",
+            "Plan budgets for different growth stages",
+            "Understand basic taxation for Indian startups",
+            "Prepare for investor due diligence"
+        ],
+        "requirements": [
+            "Basic understanding of math",
+            "Desire to build a sustainable business",
+            "No prior accounting knowledge needed"
+        ],
+        "modules": [
+            {
+                "title": "Foundations of Business Finance",
+                "lessons": [
+                    "Asset vs Liability",
+                    "The Income Statement",
+                    "Balance Sheet Basics"
+                ]
+            },
+            {
+                "title": "Cash Flow Management",
+                "lessons": [
+                    "Burn Rate",
+                    "Forecasting Cash Flow",
+                    "Managing Working Capital"
+                ]
+            }
+        ],
+        "instructor": {
+            "name": "Sarah Kidwai",
+            "title": "Chartered Accountant",
+            "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop",
+            "bio": "Sarah is a seasoned CA specializing in startup financial advisory and compliance.",
+            "expertIn": [
+                "Taxation",
+                "Financial Strategy",
+                "Auditing"
+            ],
+            "fluentIn": [
+                "English",
+                "Hindi",
+                "Urdu"
+            ],
+            "education": [
+                "CA - ICAI",
+                "B.Com - SRCC"
+            ],
+            "experience": [
+                "Partner at SK Advisory",
+                "Former Auditor at Deloitte"
+            ]
+        }
+    }
+]

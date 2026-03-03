@@ -1,0 +1,182 @@
+[
+    {
+        "id": "ss-1",
+        "title": "Noida-based startup raised $2M in Seed round",
+        "category": "Startups Stories",
+        "author": "Jaffer Mehdi",
+        "date": "Oct 20, 2023",
+        "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Learn how this startup aims to disrupt the local market with its innovative tech.",
+        "content": "Full content here..."
+    },
+    {
+        "id": "ss-2",
+        "title": "Tech giants are looking at Indian SaaS market",
+        "category": "Startups Stories",
+        "author": "Sarah Kidwai",
+        "date": "Oct 21, 2023",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop",
+        "excerpt": "A deep dive into why global investors are pivoting towards India.",
+        "content": "Content here..."
+    },
+    {
+        "id": "ss-3",
+        "title": "How a student built a million dollar company",
+        "category": "Startups Stories",
+        "author": "Rohan Verma",
+        "date": "Oct 22, 2023",
+        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "The inspiring story of a young entrepreneur from Indore.",
+        "content": "Content here..."
+    },
+    {
+        "id": "smb-1",
+        "title": "How SMBs are adapting to digital transformation",
+        "category": "SMBs",
+        "author": "Sarah Kidwai",
+        "date": "Oct 18, 2023",
+        "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1974&auto=format&fit=crop",
+        "excerpt": "A deep dive into the challenges and opportunities for small businesses.",
+        "content": "Content here..."
+    },
+    {
+        "id": "smb-2",
+        "title": "Scaling a family business in the modern era",
+        "category": "SMBs",
+        "author": "Amit Sharma",
+        "date": "Oct 19, 2023",
+        "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Traditional methods meet modern technology for better efficiency.",
+        "content": "Content here..."
+    },
+    {
+        "id": "smb-3",
+        "title": "Local manufacturing is making a huge comeback",
+        "category": "SMBs",
+        "author": "Priya Singh",
+        "date": "Oct 20, 2023",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Why 'Make in India' is becoming a reality for small manufacturers.",
+        "content": "Content here..."
+    },
+    {
+        "id": "hs-1",
+        "title": "The rise of women entrepreneurs in Tech",
+        "category": "HerStory",
+        "author": "Anjali Gupta",
+        "date": "Oct 15, 2023",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Breaking barriers and setting new benchmarks in the tech industry.",
+        "content": "Content here..."
+    },
+    {
+        "id": "hs-2",
+        "title": "Empowering rural women through entrepreneurship",
+        "category": "HerStory",
+        "author": "Meera Das",
+        "date": "Oct 16, 2023",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop",
+        "excerpt": "Stories of success from the heartlands of India.",
+        "content": "Content here..."
+    },
+    {
+        "id": "hs-3",
+        "title": "Balancing life and a million-dollar startup",
+        "category": "HerStory",
+        "author": "Sushma Rau",
+        "date": "Oct 17, 2023",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop",
+        "excerpt": "Leading female founders share their personal growth hacks.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sl-1",
+        "title": "Bootstrapping vs VC Funding: What to choose?",
+        "category": "Startup Learning",
+        "author": "Rohan Verma",
+        "date": "Oct 12, 2023",
+        "image": "https://images.unsplash.com/photo-1553484771-047a44eee27b?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Pros and cons of different funding models for your early-stage startup.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sl-2",
+        "title": "Mastering the perfect investor pitch deck",
+        "category": "Startup Learning",
+        "author": "John Smith",
+        "date": "Oct 13, 2023",
+        "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "The ultimate guide to what investors really want to see.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sl-3",
+        "title": "Why product market fit is more important than code",
+        "category": "Startup Learning",
+        "author": "Dave Richards",
+        "date": "Oct 14, 2023",
+        "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Avoiding common pitfalls in the early days of development.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sf-1",
+        "title": "Understanding Series A funding rounds",
+        "category": "Startup Funding",
+        "author": "Amit Sharma",
+        "date": "Oct 10, 2023",
+        "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2022&auto=format&fit=crop",
+        "excerpt": "What investors look for in your Series A pitch deck.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sf-2",
+        "title": "How to valuation your pre-seed startup",
+        "category": "Startup Funding",
+        "author": "Sarah Miller",
+        "date": "Oct 11, 2023",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "A realistic approach to numbers before you have revenue.",
+        "content": "Content here..."
+    },
+    {
+        "id": "sf-3",
+        "title": "The importance of a lead investor",
+        "category": "Startup Funding",
+        "author": "Dave Richards",
+        "date": "Oct 12, 2023",
+        "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "Why having a heavy hitter can make or break your round.",
+        "content": "Content here..."
+    },
+    {
+        "id": "cs-1",
+        "title": "Case Study: The growth of a hyperlocal delivery app",
+        "category": "Case Study",
+        "author": "Priya Singh",
+        "date": "Oct 05, 2023",
+        "image": "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "How data-driven decisions led to a 300% growth in six months.",
+        "content": "Content here..."
+    },
+    {
+        "id": "cs-2",
+        "title": "Case Study: Pivoting from B2C to B2B SaaS",
+        "category": "Case Study",
+        "author": "Jaffer Mehdi",
+        "date": "Oct 06, 2023",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "A detailed look at the strategy behind a successful business pivot.",
+        "content": "Content here..."
+    },
+    {
+        "id": "cs-3",
+        "title": "Case Study: Modernizing a family logistics firm",
+        "category": "Case Study",
+        "author": "Anjali Gupta",
+        "date": "Oct 07, 2023",
+        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop",
+        "excerpt": "How IoT and automation saved a 30-year-old business.",
+        "content": "Content here..."
+    }
+]

@@ -1,0 +1,18 @@
+{
+    "id": "u-1",
+    "name": "Alex Johnson",
+    "email": "alex@example.com",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop",
+    "role": "Entrepreneur",
+    "bio": "Building the future of sustainable tech. Founder of EcoFlow. Passionate about helping other startups scale sustainably.",
+    "socials": {
+        "twitter": "https://twitter.com/alexjs",
+        "linkedin": "https://linkedin.com/in/alexjs",
+        "github": "https://github.com/alexjs"
+    },
+    "stats": {
+        "coursesCompleted": 5,
+        "articlesRead": 12,
+        "startupsFollowed": 8
+    }
+}
